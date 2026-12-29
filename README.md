@@ -25,7 +25,7 @@ I'm **Baibhab Mund**, a Software Developer working across application developmen
 I enjoy taking ideas from concept to implementation — whether that's developing an application, building an intelligent workflow, integrating APIs, or transforming raw data into actionable insights.
 
 - 💻 Developing web applications, Android applications, and backend systems.
-- 🤖 Working with AI-powered applications, LLM integrations, and robotics.
+- 🤖 Working on AI-powered applications, LLM integrations, and robotics.
 - 📊 Exploring data engineering, analytics, and business intelligence.
 - ⚙️ Interested in automation, scalable architectures, and practical problem-solving.
 - 🎓 B.Tech Computer Science & Engineering — Data Science specialization.
@@ -109,6 +109,10 @@ Hands-on experience across software development, analytics, and technology imple
 ## `06. CONTRIBUTION ACTIVITY`
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/baibhabmund/baibhabmund/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=baibhabmund&bg_color=020617&color=38BDF8&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
