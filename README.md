@@ -1,138 +1,89 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,40:172554,75:0369A1,100:06B6D4&text=BAIBHAB%20MUND&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20%7C%20DATA%20%7C%20ROBOTICS&descSize=14&descAlignY=59&animation=fadeIn" width="100%" />
+<img src="./assets/hero.svg" width="100%" alt="Baibhab Mund, software developer: applications, AI, data and robotics" />
+<img src="./assets/ticker.svg" width="100%" alt="Python, Java, C++, TypeScript, Android, React and more" />
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+intelligent+digital+experiences.;Engineering+solutions+with+code+and+data.;Exploring+AI%2C+automation+%26+robotics.;Turning+ideas+into+working+products." alt="Animated developer introduction" />
-</a>
+<a href="https://my-portfolio-jade-phi-63.vercel.app/"><img src="./assets/b-portfolio.svg" width="24%" alt="Portfolio" /></a>
+<a href="https://github.com/baibhabmund?tab=repositories"><img src="./assets/b-github.svg" width="24%" alt="GitHub" /></a>
+
+</div>
 
 <br/>
 
-<a href="https://my-portfolio-jade-phi-63.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/baibhabmund?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-1E293B?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://github.com/baibhabmund?tab=followers"><img src="https://img.shields.io/github/followers/baibhabmund?style=for-the-badge&color=2563EB&logo=github" /></a>
+<img src="./assets/h-about.svg" width="100%" alt="About" />
 
-<img src="https://komarev.com/ghpvc/?username=baibhabmund&style=flat-square&color=0891B2&label=PROFILE+VISITORS" />
+I'm **Baibhab Mund**. I build applications, work with data, wire AI into products and get robots to do useful things.
 
-</div>
+I like taking an idea all the way to something that runs: an app, a workflow, an API integration, or a pile of raw data turned into a decision.
 
----
+- Web applications, Android apps and backend systems
+- AI-powered applications, LLM integrations and robotics
+- Data engineering, analytics and business intelligence
+- Automation and architectures that scale
+- B.Tech in Computer Science & Engineering, Data Science specialization
 
-## `01. ABOUT ME`
-
-I'm **Baibhab Mund**, a Software Developer working across application development, data analytics, AI integrations, and robotics.
-
-I enjoy taking ideas from concept to implementation — whether that's developing an application, building an intelligent workflow, integrating APIs, or transforming raw data into actionable insights.
-
-- 💻 Developing web applications, Android applications, and backend systems.
-- 🤖 Working on AI-powered applications, LLM integrations, and robotics.
-- 📊 Exploring data engineering, analytics, and business intelligence.
-- ⚙️ Interested in automation, scalable architectures, and practical problem-solving.
-- 🎓 B.Tech Computer Science & Engineering — Data Science specialization.
-
-**Current mindset:** Build things that work. Understand how they work. Make them better.
-
----
-
-## `02. PROFESSIONAL EXPERIENCE`
-
-**Software Development | Data Analytics | AI & Robotics**
-
-Hands-on experience across software development, analytics, and technology implementation.
-
-- Developed and maintained Android applications and web interfaces.
-- Worked on AI-powered conversational experiences and API integrations.
-- Built dashboards and reporting workflows using SQL, Python, Excel, and BI tools.
-- Worked with application testing, release validation, Git, and Jira.
-- Contributed to robotics software integrations and product development.
-
----
-
-## `03. TECHNICAL ARSENAL`
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript,typescript,r&theme=dark" />
-
-**FRONTEND & BACKEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,spring,django,tailwind&theme=dark" />
-
-**DATABASES & DATA**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=dark" />
-
-**AI / ML & DATA SCIENCE**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" />
-
-**DEVELOPMENT & INFRASTRUCTURE**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,androidstudio,vscode,figma&theme=dark" />
-
-</div>
-
-**Additional tools:** Power BI · Tableau · Excel · Apache Spark · Hadoop · Kafka · Prisma · REST APIs · Gradio · Generative AI · NLP.
-
----
-
-## `04. SELECTED PROJECTS`
-
-| PROJECT | DESCRIPTION | TECHNOLOGY |
-|---|---|---|
-| [FluentX](https://github.com/baibhabmund/Fluenta) | Education and language-training platform with consultation, authentication and payment workflows. | Next.js, TypeScript, PostgreSQL, Prisma |
-| [My Portfolio](https://github.com/baibhabmund/My-Portfolio) | Personal developer portfolio with interactive design and modern UI. | Next.js, TypeScript, Tailwind, Framer Motion |
-| [Pulse](https://github.com/baibhabmund/Pulse---Track-your-Workforce) | Workforce and task management application with admin and employee workflows. | React, Express, PostgreSQL |
-| [Nursing Admission Assistant](https://github.com/baibhabmund/Nursing-college-AI-assistant) | Bilingual conversational assistant for nursing admission information. | Python, Gradio, RapidFuzz |
-| [Customer Segmentation](https://github.com/baibhabmund/Customer-Segmentation-for-a-Retail-Store-Project-with-Industrial-Documentation) | Customer segmentation using K-Means clustering and exploratory data analysis. | Python, Pandas, Scikit-learn, Power BI |
-
----
-
-## `05. GITHUB ANALYTICS`
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=baibhabmund&show_icons=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=06B6D4" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baibhabmund&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8" />
+> **Build things that work. Understand how they work. Make them better.**
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=baibhabmund&theme=tokyonight&hide_border=true&background=020617&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8" />
+<img src="./assets/h-experience.svg" width="100%" alt="Experience" />
 
-</div>
+**Software development / Data analytics / AI & robotics**
 
----
+- Developed and maintained Android applications and web interfaces
+- Built AI-powered conversational experiences and API integrations
+- Made dashboards and reporting workflows with SQL, Python, Excel and BI tools
+- Handled application testing, release validation, Git and Jira
+- Contributed to robotics software integrations and product development
 
-## `06. CONTRIBUTION ACTIVITY`
+<br/>
 
-<div align="center">
+<img src="./assets/h-stack.svg" width="100%" alt="Stack" />
+<img src="./assets/stack.svg" width="100%" alt="Python, Java, C++, C, JavaScript, TypeScript, R, HTML, CSS, React, Next.js, Node.js, Spring, Django, Tailwind, MySQL, PostgreSQL, MongoDB, SQLite, Prisma, TensorFlow, PyTorch, scikit-learn, Generative AI, NLP, Gradio, Power BI, Tableau, Excel, Spark, Hadoop, Kafka, Git, GitHub, Docker, Linux, Android Studio, VS Code, Figma, REST APIs" />
 
-<img src="https://raw.githubusercontent.com/baibhabmund/baibhabmund/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%" />
+<br/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=baibhabmund&bg_color=020617&color=38BDF8&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## `07. CONNECT WITH ME`
+<img src="./assets/h-projects.svg" width="100%" alt="Projects" />
 
 <div align="center">
 
-<a href="https://github.com/baibhabmund"><img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://my-portfolio-jade-phi-63.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Website-0369A1?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/baibhabmund/Fluenta"><img src="./assets/p-fluentx.svg" width="49.5%" alt="Fluentx" /></a>
+<a href="https://github.com/baibhabmund/My-Portfolio"><img src="./assets/p-portfolio.svg" width="49.5%" alt="Portfolio" /></a>
+<a href="https://github.com/baibhabmund/Pulse---Track-your-Workforce"><img src="./assets/p-pulse.svg" width="49.5%" alt="Pulse" /></a>
+<a href="https://github.com/baibhabmund/Nursing-college-AI-assistant"><img src="./assets/p-nursing.svg" width="49.5%" alt="Admission Ai" /></a>
+<a href="https://github.com/baibhabmund/Customer-Segmentation-for-a-Retail-Store-Project-with-Industrial-Documentation"><img src="./assets/p-segments.svg" width="49.5%" alt="Segments" /></a>
+<a href="https://github.com/baibhabmund?tab=repositories"><img src="./assets/p-more.svg" width="49.5%" alt="All Repos" /></a>
 
-<br/><br/>
+</div>
 
-**Interested in technology, meaningful collaboration, and building what comes next.**
+<br/>
 
-`CODE → BUILD → INNOVATE → REPEAT`
+<img src="./assets/h-telemetry.svg" width="100%" alt="Telemetry" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06B6D4,50:172554,100:020617" width="100%" />
+<div align="center">
+
+<img width="49%" src="https://streak-stats.demolab.com?user=baibhabmund&background=07080A&hide_border=true&ring=C8FF2E&fire=FF5A36&currStreakLabel=C8FF2E&currStreakNum=ECEFE8&sideNums=ECEFE8&sideLabels=ECEFE8&dates=7C8578" alt="Contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baibhabmund&layout=compact&langs_count=8&bg_color=07080A&hide_border=true&title_color=C8FF2E&text_color=ECEFE8" alt="Top languages" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=baibhabmund&bg_color=07080A&hide_border=true&color=ECEFE8&line=C8FF2E&point=FF5A36&area=true&area_color=C8FF2E" alt="Contribution activity graph" />
+
+<img width="100%" src="https://raw.githubusercontent.com/baibhabmund/baibhabmund/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+
+</div>
+
+<br/>
+
+<img src="./assets/h-connect.svg" width="100%" alt="Connect" />
+
+<div align="center">
+
+Interested in technology, meaningful collaboration, and building what comes next.
+
+<a href="https://my-portfolio-jade-phi-63.vercel.app/"><img src="./assets/b-portfolio.svg" width="24%" alt="Portfolio" /></a>
+<a href="https://github.com/baibhabmund"><img src="./assets/b-github.svg" width="24%" alt="GitHub profile" /></a>
+
+<img src="./assets/footer.svg" width="100%" alt="Code, build, innovate, repeat" />
+
+<img src="https://komarev.com/ghpvc/?username=baibhabmund&style=flat-square&color=4d6b00&label=PROFILE+VISITORS" alt="Profile visitors" />
 
 </div>
